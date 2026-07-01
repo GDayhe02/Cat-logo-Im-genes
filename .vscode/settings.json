@@ -1,0 +1,8 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^cd /d \"C:\\\\Users\\\\Oficina\\\\BYG VAN Dropbox\\\\DAYHE España\\\\04_PROYECTOS\\\\21-PR-14 PGE\\+POP Chiva\\\\Documentos técnicos\\\\GIS\\\\2604_VP ajustes\\\\VISOR\\\\PGE Chiva\\\\Visor 4 - Catálogo\\\\00 Fotos ALL\\\\Catálogo-Imágenes\" ;& copy /Y \"visor-capas\\.html\" \"index\\.html\"$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
